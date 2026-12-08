@@ -4,13 +4,45 @@ A beginner-friendly, hands-on learning path for building Angular applications wi
 
 Every chapter contains original explanations, practical examples, quick review questions with answers, solved exercises, and a solved coding challenge. Examples are designed for beginners and should be checked against the Angular version used by your project, especially when a feature changes between releases.
 
+## Contents
+
+- [Who these notes are for](#who-these-notes-are-for)
+- [Prerequisites](#prerequisites)
+- [Set up and run an Angular app](#set-up-and-run-an-angular-app)
+- [How to study](#how-to-study)
+- [What you will learn](#what-you-will-learn)
+- [Course map](#course-map)
+- [Practice projects](#practice-projects)
+- [How to use examples and solutions](#how-to-use-examples-and-solutions)
+- [Repository layout](#repository-layout)
+- [License](#license)
+
 ## Who these notes are for
 
-These notes are for learners who want to understand Angular from the ground up. Basic HTML, CSS, JavaScript, and command-line familiarity are useful. Chapter 001 explains the learning order and prerequisites.
+These notes are for learners who want to understand Angular from the ground up, and for developers who want a structured refresher. You can study the chapters in sequence or use the course map to revisit one subject.
 
-## Start a local Angular project
+## Prerequisites
 
-Install a supported Node.js release, then install the Angular CLI and create a project:
+You do not need prior Angular experience. Before starting, it helps to know:
+
+- Basic HTML elements, forms, and semantic markup.
+- CSS selectors, layout, and responsive styles.
+- JavaScript variables, functions, arrays, objects, modules, and promises.
+- Basic TypeScript types and interfaces. The early chapters introduce the parts Angular uses.
+- How to open a terminal, move between folders, and run commands.
+
+If one of these topics is new, begin at Chapter 001 and use Chapters 003 to 008 to build the foundation.
+
+## Set up and run an Angular app
+
+Install a Node.js release supported by the Angular version you plan to use. Check that Node.js and npm are available:
+
+```bash
+node --version
+npm --version
+```
+
+Install the Angular CLI, create a starter project, and run its development server:
 
 ```bash
 npm install -g @angular/cli
@@ -19,18 +51,38 @@ cd my-angular-app
 ng serve --open
 ```
 
-The development server watches source files and refreshes the browser as you make changes. Use the CLI commands generated for your project when package or setup options differ.
+The CLI asks setup questions such as stylesheet format and whether to configure routing. Choose options that match the examples you plan to follow. The development server watches source files and refreshes the browser as you make changes. Use the project-local tooling and generated configuration when commands or options differ between Angular versions.
 
 ## How to study
 
-1. Read chapters in order, especially while learning Angular for the first time.
-2. Run each example in a small local project and inspect the result.
-3. Change one value or behavior at a time so you can see what caused the difference.
-4. Attempt each exercise before reading its worked solution.
-5. Keep a small application evolving as you learn routing, forms, HTTP, testing, and deployment.
-6. Revisit the security, accessibility, and performance chapters before releasing an application.
+1. Start with Chapter 001, then follow the numbered order for a full learning path.
+2. Read the explanation, trace each example, and predict its result before running it.
+3. Build a small local app and type the code yourself instead of only copying it.
+4. Change one input or behavior at a time, then observe what changed.
+5. Attempt review questions and exercises before checking the included answers.
+6. Add each new concept to one small application as you progress through routing, forms, HTTP, testing, and deployment.
+7. Revisit security, accessibility, performance, and production chapters before releasing an app.
+
+Study in short sessions and keep notes about errors you encountered and how you solved them. Angular examples can depend on a project's version and configuration, so use the project's compiler errors and generated setup as clues when a snippet needs an adjustment.
+
+## What you will learn
+
+By the end of the course, you should be able to:
+
+- Create and organize Angular workspaces, standalone components, templates, styles, directives, and pipes.
+- Pass data between components and manage reactive UI state with signals and RxJS.
+- Build injectable services and choose appropriate provider scopes.
+- Configure routes, navigation, guards, resolvers, and lazy-loaded features.
+- Create accessible forms, validate input, and communicate useful error states.
+- Call HTTP APIs, handle request lifecycle and errors, and organize remote data.
+- Apply security boundaries, rendering and hydration strategies, localization, and accessibility practices.
+- Measure and improve performance, test important behavior, and debug application issues.
+- Configure production builds, deployment, monitoring, service workers, reusable libraries, and workspace tooling.
+- Plan feature boundaries and complete a production-minded capstone application.
 
 ## Course map
+
+The map is grouped by learning area. Each entry opens the corresponding lesson file. All 114 chapters are included.
 
 ### Start Here and Setup
 
@@ -172,12 +224,29 @@ The development server watches source files and refreshes the browser as you mak
 
 ## Suggested project milestones
 
-- **Milestone 1:** Create a small component-based profile or product page.
-- **Milestone 2:** Add navigation, route parameters, and a not-found page.
-- **Milestone 3:** Build a validated form and display clear loading and error states.
-- **Milestone 4:** Connect the application to an HTTP API and test its services.
-- **Milestone 5:** Add accessibility, security, and performance improvements.
-- **Milestone 6:** Build and deploy a production-ready capstone.
+## Practice projects
+
+Use one project throughout the course so that each topic builds on earlier work. A course planner, task tracker, recipe catalog, or small store can provide enough features for practice.
+
+1. **Foundation:** Create a home page with reusable components and responsive styles.
+2. **Interaction:** Add lists, filters, empty states, inputs, and component communication.
+3. **Structure:** Split the app into features, services, and shared UI; add routes and a not-found page.
+4. **Data:** Add a validated form and connect it to a mock or real API with loading, success, empty, and failure states.
+5. **Quality:** Add unit and integration tests, keyboard support, accessibility checks, and useful diagnostics.
+6. **Release:** Review security, performance, production configuration, deployment paths, and monitoring.
+7. **Capstone:** Complete the production-minded app in Chapter 113 and use Chapter 114 to check your understanding.
+
+## How to use examples and solutions
+
+The solved material is provided for learning and self-checking. For the best practice:
+
+- Try the question or coding task before reading its solution.
+- Run code in a matching Angular project and confirm the behavior yourself.
+- Treat illustrative data and API calls as examples. Add real validation, error handling, and tests before adapting them to a production app.
+- Do not copy secrets, tokens, or private environment settings into source files.
+- If a feature or API differs in your project, check the installed Angular version and adapt the example deliberately.
+
+The chapter solutions demonstrate one valid approach. Real applications may use different patterns based on their requirements, team conventions, and supported browser environments.
 
 ## Repository layout
 
