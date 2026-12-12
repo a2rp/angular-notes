@@ -190,3 +190,7 @@ describe('PriceService', () => {
 ```
 
 The test controls the policy and verifies the public calculation without any external dependency.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
