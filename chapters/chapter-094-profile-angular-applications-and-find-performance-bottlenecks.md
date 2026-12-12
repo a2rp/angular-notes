@@ -101,3 +101,7 @@ Create a concise plan for a slow catalog route without making an unmeasured code
 7. Compare before/after metrics and check error and accessibility behavior.
 
 This plan avoids premature optimization and produces evidence for the next implementation step.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
