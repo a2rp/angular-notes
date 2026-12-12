@@ -207,3 +207,7 @@ export class HelpHostComponent {
 ```
 
 For a production host, query the intended `<ng-container>` if injecting the component's root container would not place the panel at the desired location. The lifetime remains explicit and only one help panel is active.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
