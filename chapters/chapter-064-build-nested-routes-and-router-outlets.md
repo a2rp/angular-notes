@@ -158,3 +158,7 @@ export const routes: Routes = [{
 ```
 
 The shell and its navigation remain visible while Angular swaps the child view in the nested outlet.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
