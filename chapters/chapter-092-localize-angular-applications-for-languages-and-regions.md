@@ -128,3 +128,7 @@ Mark a task-count message for translation and format a due date using Angular's 
 ```
 
 Configure the active locale and provide translated message catalogs for each supported locale. Test date formatting and plural behavior with representative locale values.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
