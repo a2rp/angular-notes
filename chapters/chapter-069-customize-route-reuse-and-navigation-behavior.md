@@ -114,3 +114,7 @@ goToPage(page: number): void {
 ```
 
 Validate `page` before calling this method. The current search query remains shareable in the URL, and normal history behavior remains intact because `replaceUrl` is not set.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
