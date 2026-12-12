@@ -213,3 +213,7 @@ console.log(summary);
 ```
 
 The function does not change the input array. In a later Angular component, this summary can be calculated from state and displayed by a template.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
