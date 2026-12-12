@@ -115,3 +115,7 @@ function parseRuntimeConfig(value: unknown): RuntimeConfig {
 ```
 
 Load and validate this configuration before the app needs it. Keep credentials out of the JSON file because every visitor can inspect it.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
