@@ -110,3 +110,7 @@ export class MessageComponent {
 ```
 
 Pass the API string as an input. Angular interpolation displays it as text. Validate the response shape at the API boundary and do not mark it trusted HTML.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
