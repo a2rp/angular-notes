@@ -126,3 +126,7 @@ ng build
 ```
 
 Inspect the generated component and add it to the application through its template or route. The following chapter explains the files that make these commands work.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
