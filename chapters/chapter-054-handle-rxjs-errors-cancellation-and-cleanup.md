@@ -169,3 +169,7 @@ readonly state$ = this.query$.pipe(
 ```
 
 The error message does not reveal internal details, the inner recovery leaves the query stream active, and `switchMap` makes the latest query authoritative.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
