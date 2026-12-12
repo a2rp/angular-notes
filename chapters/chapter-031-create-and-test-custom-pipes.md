@@ -168,3 +168,7 @@ export class InitialsPipe implements PipeTransform {
 ```
 
 The result is `MS`. The split handles repeated whitespace, while `slice(0, 2)` keeps the output limited to two initials.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
