@@ -171,3 +171,7 @@ export class BookFactsComponent {
 ```
 
 The component stores typed values and applies display formatting in the template. Configure locale data intentionally when the app needs regional formats.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
