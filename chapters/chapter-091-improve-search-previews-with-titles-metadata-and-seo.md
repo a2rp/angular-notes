@@ -118,3 +118,7 @@ export class SiteTitleStrategy extends TitleStrategy {
 ```
 
 Register it using the router's title strategy provider token. Add route-specific titles for public pages, and verify the initial HTML produced by SSR or prerendering contains the expected title.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
