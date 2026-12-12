@@ -151,3 +151,7 @@ Create a button and defer a notes component until the user activates the button.
 ```
 
 The notes panel is kept out of the initial view until the button interaction. In a real project, confirm that its component is eligible for deferral and that the production build creates a separate chunk.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
