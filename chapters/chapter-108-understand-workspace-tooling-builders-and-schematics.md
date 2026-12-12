@@ -182,3 +182,7 @@ npm run check:portal
 ```
 
 The command should be adjusted if the workspace uses a different package manager or target name. This is a focused script, not a custom builder, because it composes an existing task without introducing new tooling code.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
