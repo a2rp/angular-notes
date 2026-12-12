@@ -160,3 +160,7 @@ export class ProductCardComponent {
 ```
 
 The input is read-only, the local interaction is signal state, and the component does not need manual change-detection calls for its own button event.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
