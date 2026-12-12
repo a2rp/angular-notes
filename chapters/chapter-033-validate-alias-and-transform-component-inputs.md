@@ -191,3 +191,7 @@ export class BookCoverComponent {
 ```
 
 The required title communicates a real dependency, the size input has a useful default, and the numeric transform supports an attribute value. Production code should also handle or validate invalid page counts.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
