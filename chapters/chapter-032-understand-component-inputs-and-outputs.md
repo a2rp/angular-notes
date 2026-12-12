@@ -184,3 +184,7 @@ export class FavoriteButtonComponent {
 ```
 
 The child describes an event and payload. The parent decides how and where the favorite is stored.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
