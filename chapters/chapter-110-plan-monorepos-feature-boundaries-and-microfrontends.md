@@ -158,3 +158,7 @@ if (isCartItemAddedEvent(message)) {
 ```
 
 This guard validates the fields needed by the receiver. A real message bus should also handle malformed events, unknown event versions, and logging without leaking personal data.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
