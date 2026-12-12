@@ -163,3 +163,7 @@ export class EditorPageComponent implements CanLeavePage {
 ```
 
 For server rendering and accessible user experience, replace `window.confirm` with an application dialog service that is safe for the app's runtime and returns the user's decision asynchronously.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
