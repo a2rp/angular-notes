@@ -204,3 +204,7 @@ export class BuildSummaryComponent {}
 ```
 
 In a production library, add tests for each tone, document the public inputs, and make sure the component's text remains readable at the chosen contrast levels.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
