@@ -112,3 +112,7 @@ bootstrapApplication(AppComponent, {
 ```
 
 Supply the same name to the server render and initial browser render. Avoid computing random or environment-specific text inside the template.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
