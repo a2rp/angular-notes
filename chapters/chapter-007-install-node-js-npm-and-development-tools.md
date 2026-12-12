@@ -142,3 +142,7 @@ Assume the Angular CLI command `ng serve` should be available as `npm start`. Ad
 ```
 
 In a real project, edit the existing `scripts` object and keep its other entries. Then run `npm start` from the directory containing `package.json`.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
