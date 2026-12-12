@@ -176,3 +176,7 @@ form = new FormGroup({
 ```
 
 The group owns the cross-field rule. Include the error ID in the confirmation input's `aria-describedby` while visible.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
