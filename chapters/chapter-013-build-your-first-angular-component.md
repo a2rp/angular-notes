@@ -168,3 +168,7 @@ export class ReadingCardComponent {
 ```
 
 The component is reusable as a unit. The next chapter moves its template and style into separate files, a common shape for larger components.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
