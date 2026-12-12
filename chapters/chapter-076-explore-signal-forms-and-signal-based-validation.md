@@ -173,3 +173,7 @@ export class ContactFormComponent {
 ```
 
 In a production template, render validation messages from each field's state, associate them with `aria-describedby`, and handle the form through its submission API. Confirm the precise state accessors for the Angular version in use.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
