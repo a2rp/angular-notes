@@ -158,3 +158,7 @@ export class NoteEditorComponent {
 ```
 
 The template reference supplies the current textarea value. The signal stores the derived count so the status message updates. For a full editor, a form model may be a better fit.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
