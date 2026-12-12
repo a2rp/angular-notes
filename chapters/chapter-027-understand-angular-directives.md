@@ -155,3 +155,7 @@ export class ReadingStatusComponent {
 ```
 
 The directive toggles classes from component state. If there were only one class, `[class.finished]="finished"` would be even simpler.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
