@@ -159,3 +159,7 @@ export class ProductCatalogStore {
 ```
 
 For a production store, coordinate cancellation and repeated `load()` calls using an Observable pipeline or request identity, and clear account-specific data at the appropriate session boundary.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
