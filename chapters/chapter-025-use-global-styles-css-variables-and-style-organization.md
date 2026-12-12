@@ -203,3 +203,7 @@ app-reading-card.compact {
 ```
 
 The global token provides the default. A specific host can override the spacing value without reaching into the card's internal markup.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
