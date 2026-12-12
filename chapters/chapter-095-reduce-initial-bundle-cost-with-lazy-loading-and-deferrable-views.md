@@ -133,3 +133,7 @@ app-store-map {
 ```
 
 Provide an equivalent location list so the map is not the only way to access location information.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
