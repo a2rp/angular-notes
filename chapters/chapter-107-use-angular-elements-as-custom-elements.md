@@ -190,3 +190,7 @@ counter.addEventListener('counterReset', event => {
 ```
 
 When packaging the component, map and document the output event name and its `detail` payload, then test the element from a plain HTML page without Angular-specific host code.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
