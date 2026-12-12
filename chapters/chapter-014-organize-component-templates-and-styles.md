@@ -170,3 +170,7 @@ export class ReadingCardComponent {
 ```
 
 The component metadata connects the three files. Keep the extension and file path consistent with the actual generated workspace.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
