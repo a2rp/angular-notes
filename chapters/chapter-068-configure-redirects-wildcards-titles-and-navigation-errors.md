@@ -141,3 +141,7 @@ export const routes: Routes = [
 ```
 
 The route order handles known destinations before the fallback, and the legacy path redirects to the canonical home URL.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
