@@ -148,3 +148,7 @@ Set global CSS: src/styles.css (or the generated global stylesheet)
 ```
 
 To verify the mapping, open each file in a generated project and locate the corresponding setting. The next chapter follows the bootstrap path into the standalone root component.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
