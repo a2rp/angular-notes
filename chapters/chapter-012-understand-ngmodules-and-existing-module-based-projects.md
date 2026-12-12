@@ -150,3 +150,7 @@ export class BooksModule {}
 ```
 
 In a project version where a non-standalone declaration is already the default, the explicit `standalone: false` may be unnecessary. The key rule is that the declaring module owns the component and exports it for reuse.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
