@@ -182,3 +182,7 @@ export class PageProgressComponent {
 ```
 
 The click events call small methods. The bound disabled property prevents an invalid extra increment, and the method also clamps the value so the state remains valid.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
