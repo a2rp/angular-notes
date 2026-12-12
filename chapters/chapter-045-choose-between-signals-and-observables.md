@@ -200,3 +200,7 @@ export class ProductSearchComponent {
 ```
 
 The stream handles event timing and cancellation; the template reads a current signal value. `CatalogService.search` should return a typed Observable and handle expected errors.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
