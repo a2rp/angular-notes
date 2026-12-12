@@ -235,3 +235,7 @@ export class RatingControlComponent {
 ```
 
 The control labels the native select, keeps its value in a model, and emits a typed event so the parent can save or react to the choice.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
