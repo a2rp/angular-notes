@@ -183,3 +183,7 @@ export class PageStepperComponent {
 ```
 
 The parent receives one typed event object and can update the correct book without the child taking ownership of the collection.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
