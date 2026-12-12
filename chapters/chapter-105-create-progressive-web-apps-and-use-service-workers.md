@@ -266,3 +266,7 @@ async function saveCatalogItem(item: string): Promise<string> {
 ```
 
 `readCatalogFromLocalStorage` is an application-specific helper to implement. In a real app, prefer a deliberate storage abstraction and validate response data. The important behavior is that a failed request never returns a success message.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
