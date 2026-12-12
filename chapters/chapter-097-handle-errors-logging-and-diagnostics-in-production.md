@@ -123,3 +123,7 @@ load(): void {
 ```
 
 Do not send raw request bodies or credentials to the reporter. Include correlation metadata only when it is safe and useful.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
