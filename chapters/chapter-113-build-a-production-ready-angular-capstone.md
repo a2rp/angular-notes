@@ -288,3 +288,7 @@ console.log(allShortCourses.map(course => course.id)); // ['a', 'c']
 ```
 
 The inclusive duration boundary means a course of exactly `maxHours` is retained. Add unit tests for a blank query, case-insensitive matching, each level, and the exact duration boundary.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
