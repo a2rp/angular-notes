@@ -202,3 +202,7 @@ Usage:
 ```
 
 The reusable directive supplies the host accessibility state, while the component publishes the friendly `loading` input.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
