@@ -137,3 +137,7 @@ ng generate component features/books/book-list
 ```
 
 Then inspect the generated files and use the component from the application template or route. The next chapter explains the workspace structure and how the generated files fit together.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
