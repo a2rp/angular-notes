@@ -179,3 +179,7 @@ totalPages = 12;
 ```
 
 The model keeps the current page synchronized, while the parent supplies the maximum as a readonly input. Both the buttons and methods preserve the valid range.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
