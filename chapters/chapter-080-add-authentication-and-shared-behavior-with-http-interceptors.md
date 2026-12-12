@@ -132,3 +132,7 @@ export const apiTokenInterceptor: HttpInterceptorFn = (request, next) => {
 ```
 
 For server rendering, inject a platform-aware origin/configuration service instead of relying on `location`. The exact allowed API origin should be explicit in the application environment.
+
+## References
+
+- [Angular documentation](https://angular.dev/overview); [Angular HTTP interceptors](https://angular.dev/guide/http/interceptors)

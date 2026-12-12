@@ -104,3 +104,7 @@ export const serverRoutes: ServerRoute[] = [
 ```
 
 The public features page can be generated at build time. The invoices route may render per request only after server authentication and authorization, with private caching and sensitive invoice responses excluded from public transfer caching. The editor can use CSR if it depends on browser-only APIs.
+
+## References
+
+- [Angular documentation](https://angular.dev/overview); [Angular routing](https://angular.dev/guide/routing)
