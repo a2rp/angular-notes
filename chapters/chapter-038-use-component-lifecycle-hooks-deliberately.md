@@ -278,3 +278,7 @@ export class StatusMessageComponent implements OnInit, OnDestroy {
 ```
 
 The timer ID is retained, the display updates when the callback runs, and destruction cancels pending work.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
