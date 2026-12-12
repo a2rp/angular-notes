@@ -178,3 +178,7 @@ export class UnlessDirective {
 ```
 
 The directive owns the structural rule and reuses its embedded view. In most new code, compare this with the simpler `@if (!task.complete) { ... }` before choosing the custom directive.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
