@@ -149,3 +149,7 @@ export class PollStatusComponent {
 ```
 
 The component uses a signal as the explicit update source and ties its timer lifetime to the component injector.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
