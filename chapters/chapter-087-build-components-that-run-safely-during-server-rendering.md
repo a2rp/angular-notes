@@ -128,3 +128,7 @@ export class ThemeRootComponent {
 ```
 
 The injected storage provider must itself be safe for the current platform. A server implementation can return `null` and perform no writes; the browser implementation can access local storage.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
