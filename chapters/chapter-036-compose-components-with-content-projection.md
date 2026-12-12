@@ -169,3 +169,7 @@ export class ConfirmationPanelComponent {}
 ```
 
 The child owns the panel structure. The parent supplies the message and action, so the same shell can be reused for different confirmation content.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
