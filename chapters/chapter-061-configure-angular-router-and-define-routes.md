@@ -158,3 +158,7 @@ export class AppComponent {}
 ```
 
 Specific routes appear before the wildcard, and routed page content has a place to render.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
