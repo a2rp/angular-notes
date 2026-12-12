@@ -277,3 +277,7 @@ Before considering an Angular feature complete, confirm that:
 - Browser-only capabilities have a fallback where possible.
 - Production builds, deployment paths, and error handling have been checked.
 - No secret values are committed to source control.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
