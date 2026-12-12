@@ -186,3 +186,7 @@ export const authenticationGuard: CanActivateFn = () => {
 ```
 
 The guard injects dependencies while Angular invokes it. A real application should make `isSignedIn()` reflect its trusted session state and should still enforce authorization on the server.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
