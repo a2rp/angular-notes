@@ -94,3 +94,7 @@ Review a feature that loads `/api/account/:id` and supports account updates. Lis
 8. Logout clears user-specific Angular state and server session credentials are expired or revoked as designed.
 
 This review complements implementation testing; it does not replace a security review of the server and deployment configuration.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
