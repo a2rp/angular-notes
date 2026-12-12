@@ -110,3 +110,7 @@ Write a release smoke checklist for a localized SSR application with lazy routes
 ```
 
 The list checks the deployed system rather than only the local development server.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
