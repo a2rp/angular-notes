@@ -129,3 +129,7 @@ it('adds a request ID to a catalog call', () => {
 ```
 
 Keep the request ID generator deterministic in a unit test if the exact value matters. This test checks only that the interceptor supplies the required header.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
