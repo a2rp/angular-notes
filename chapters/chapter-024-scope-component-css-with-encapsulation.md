@@ -169,3 +169,7 @@ export class ThemedCardComponent {
 ```
 
 The parent can set `--card-accent` on `<app-themed-card>` when it needs a different theme. The title selector stays inside the component stylesheet.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
