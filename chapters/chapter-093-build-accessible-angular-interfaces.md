@@ -134,3 +134,7 @@ export class DisclosureComponent {
 ```
 
 The native button supports keyboard activation, and its expanded state reflects the panel state. Verify focus visibility and that hidden content is not focusable.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
