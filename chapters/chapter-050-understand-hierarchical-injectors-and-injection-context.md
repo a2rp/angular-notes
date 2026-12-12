@@ -167,3 +167,7 @@ export class DiagnosticPanelComponent {
 ```
 
 The panel receives `PanelLogger`; components outside its subtree receive the app-level `ConsoleLogger`. Both implementations must satisfy the same service API.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
