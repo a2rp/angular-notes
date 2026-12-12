@@ -161,3 +161,7 @@ readonly routeState$ = combineLatest([
 ```
 
 Use the result to load data with `switchMap`, and provide an explicit not-found or invalid-route state when the ID does not resolve.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
