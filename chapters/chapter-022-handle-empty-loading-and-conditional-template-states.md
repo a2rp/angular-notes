@@ -198,3 +198,7 @@ export class BookPanelComponent {
 ```
 
 This compact example keeps state, data, and error text in signals to demonstrate the view. In a production component, prefer one discriminated state object or a request abstraction so incompatible combinations cannot occur.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
