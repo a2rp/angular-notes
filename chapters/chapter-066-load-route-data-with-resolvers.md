@@ -146,3 +146,7 @@ export class OrderPageComponent {
 ```
 
 Define a global or route-specific error policy so a failed lookup results in a clear not-found or unavailable experience.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
