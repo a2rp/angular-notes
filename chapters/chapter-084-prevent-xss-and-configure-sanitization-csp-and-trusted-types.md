@@ -101,3 +101,7 @@ Design a safe strategy for rendering a user-authored formatted announcement.
 6. Test malicious tags, event attributes, and unsafe URLs, and enforce CSP/Trusted Types as additional layers.
 
 For ordinary profile text or comments, use interpolation instead of rich HTML. The safest implementation is the one that avoids creating an HTML injection requirement.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
