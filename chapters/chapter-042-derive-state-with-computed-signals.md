@@ -199,3 +199,7 @@ export class CartSummary {
 ```
 
 Changing a line or tax rate updates the derived values automatically. For currency presentation, format the values in the template with Angular's currency pipe.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
