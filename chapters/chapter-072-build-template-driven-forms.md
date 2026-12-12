@@ -184,3 +184,7 @@ export class NewsletterFormComponent {
 ```
 
 The form uses native input semantics, Angular validation state, and an accessible status message.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
