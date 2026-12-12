@@ -172,3 +172,7 @@ readonly results$ = this.query.valueChanges.pipe(
 ```
 
 The pipeline performs text normalization before deduplication, waits for typing to pause, and uses `switchMap` so only the most recent search remains relevant. Add error recovery at the appropriate boundary for the application's desired behavior.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
