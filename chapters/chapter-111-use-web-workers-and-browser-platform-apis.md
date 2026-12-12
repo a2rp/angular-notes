@@ -207,3 +207,7 @@ worker.addEventListener('message', ({ data }: MessageEvent<SumResponse>) => {
 ```
 
 In a real component, create and terminate the worker using the component's lifecycle, and validate any data crossing a trust boundary at runtime.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
