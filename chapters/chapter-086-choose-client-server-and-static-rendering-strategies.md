@@ -123,3 +123,7 @@ export const serverRoutes: ServerRoute[] = [
 ```
 
 The public pages are generated ahead of time. The dashboard can render per request if it needs user-specific HTML, with private caching and server authorization. A CSR dashboard is also valid if its product requirements favor static hosting and browser-side loading.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
