@@ -193,3 +193,7 @@ export class TaskService {
 ```
 
 Components can inject this service, render `tasks()`, and call `add` or `complete`. In a larger production application, use a collision-resistant ID strategy rather than relying on the current time alone.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
