@@ -163,3 +163,7 @@ readonly searchState$ = this.query$.pipe(
 ```
 
 The per-request error handler keeps future searches alive, and `switchMap` ensures a new term replaces the old request.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
