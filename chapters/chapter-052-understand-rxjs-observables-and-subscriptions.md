@@ -175,3 +175,7 @@ export class AlertListenerComponent {
 ```
 
 The subscription is tied to the component's lifetime. A real app would update a visible notification state instead of only logging.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
