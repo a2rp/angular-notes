@@ -152,3 +152,7 @@ export class ProductApiService {
 ```
 
 The service centralizes the endpoint and typed request methods. The server remains responsible for validation and authorization.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
