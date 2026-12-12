@@ -152,3 +152,7 @@ export class CatalogPageComponent {
 ```
 
 The service owns the API boundary. Query, sort, and menu state are local in this sketch; if category and sort must be bookmarkable, synchronize those values with the router instead. Add an explicit request-state model for loading and failures in the complete page.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
