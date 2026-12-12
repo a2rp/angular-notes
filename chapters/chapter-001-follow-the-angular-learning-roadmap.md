@@ -152,3 +152,7 @@ export class CourseWelcomeComponent {
 ```
 
 The `@for` block repeats one list item per milestone. Tracking by a stable `id` helps Angular match each item when the list changes. The next chapters unpack these ideas in order.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
