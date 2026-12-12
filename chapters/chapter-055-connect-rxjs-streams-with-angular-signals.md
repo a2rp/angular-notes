@@ -190,3 +190,7 @@ export class SearchResultsComponent {
 ```
 
 The component keeps the current query as a signal, applies stream-specific behavior at the boundary, and renders the latest result list as a signal.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
