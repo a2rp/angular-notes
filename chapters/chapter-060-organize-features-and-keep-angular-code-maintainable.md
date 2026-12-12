@@ -164,3 +164,7 @@ src/app/features/orders/
 ```
 
 The route file owns feature navigation, pages coordinate the screens, the card renders one order, the service owns data access, and the model defines the domain shape. Add tests next to files according to the workspace convention.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
