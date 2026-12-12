@@ -212,3 +212,7 @@ removePhone(index: number): void {
 ```
 
 The parent form group must include `phoneNumbers`, for example `form = new FormGroup({ phoneNumbers: this.phoneNumbers })`; the `formArrayName` directive connects the rendered repeated inputs to that array.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
