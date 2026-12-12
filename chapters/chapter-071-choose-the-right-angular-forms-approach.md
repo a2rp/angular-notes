@@ -144,3 +144,7 @@ submit(): void {
 ```
 
 The auth service should handle server errors safely. Never log or persist a raw password in client storage.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
