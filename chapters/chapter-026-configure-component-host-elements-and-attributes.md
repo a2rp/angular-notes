@@ -154,3 +154,7 @@ export class StatusBadgeComponent {
 ```
 
 The host owns the reusable status class and accessible label. A parent can use the badge through its selector without targeting the internal span.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
