@@ -142,3 +142,7 @@ export class NoteComponent {
 ```
 
 The directive owns a reusable host class binding. The component controls whether it is active through a typed boolean value.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
