@@ -122,3 +122,7 @@ export const COURSE_ROUTES: Routes = [
 ```
 
 The list and detail routes are resolved under `/courses`, and the feature route definition stays beside its feature code.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
