@@ -172,3 +172,7 @@ export class BookSummaryComponent {
 ```
 
 The template reads three class properties and displays them as text. The following lesson explains how to bind values to DOM properties instead of text nodes.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
