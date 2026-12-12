@@ -211,3 +211,7 @@ export class ResourceUrlService {
 ```
 
 Use `appProviders` in the standalone bootstrap configuration. The token makes the configuration testable and avoids hard-coding the base path in every data service.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
