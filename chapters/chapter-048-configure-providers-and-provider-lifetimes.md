@@ -165,3 +165,7 @@ export const routes: Routes = [{
 ```
 
 The help feature can inject `SUPPORT_EMAIL`, while the value is scoped to its route provider configuration. Replace the example address with the application's public support contact.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
