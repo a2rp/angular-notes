@@ -98,3 +98,7 @@ Sensitive data: Redact account ID and all request credentials before sharing log
 ```
 
 A precise report narrows whether the issue is duplicate requests, stale shared state, route lifecycle, or rendering keys.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
