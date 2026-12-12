@@ -150,3 +150,7 @@ export class TitleEditorComponent {
 ```
 
 In a production implementation, prefer Angular's render lifecycle utilities over arbitrary timers when coordinating focus after a view update. The optional query is necessary because the input exists only while editing. The test should verify keyboard focus and the absence case.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
