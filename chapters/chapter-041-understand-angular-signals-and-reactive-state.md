@@ -186,3 +186,7 @@ export class ScoreStore {
 ```
 
 A component can display `store.score()` and call `store.add(5)`, while the service remains the only owner allowed to replace the score directly.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
