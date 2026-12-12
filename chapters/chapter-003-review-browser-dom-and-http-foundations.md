@@ -151,3 +151,7 @@ Write plain JavaScript that reads a heading's text and changes a status paragrap
 ```
 
 The code reads existing content and writes plain text with `textContent`. In an Angular application, the same UI would normally be driven by component state and template bindings.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
