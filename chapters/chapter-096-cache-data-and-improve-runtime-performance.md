@@ -151,3 +151,7 @@ export class CategoryLookupService {
 ```
 
 For production use, define error retry behavior, cache expiration, concurrent invalidation semantics, and whether any values vary by account. This challenge uses public lookup data only.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
