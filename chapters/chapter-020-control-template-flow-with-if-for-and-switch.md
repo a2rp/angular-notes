@@ -209,3 +209,7 @@ export class BookResultsComponent {
 ```
 
 The outer condition handles loading and error states. The loop renders results and its `@empty` branch handles a successful response with no books.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
