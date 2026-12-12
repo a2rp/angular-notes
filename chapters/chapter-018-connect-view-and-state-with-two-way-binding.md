@@ -154,3 +154,7 @@ export class TitlePreviewComponent {
 ```
 
 The input updates the class property, and interpolation displays its latest value. For more elaborate validation, move to a form model instead of growing this simple example indefinitely.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
