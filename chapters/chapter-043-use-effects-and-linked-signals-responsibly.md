@@ -190,3 +190,7 @@ export class DisplayPreference {
 ```
 
 For an application that uses server rendering, inject a platform-aware storage service rather than accessing browser storage directly. The effect remains focused on synchronizing a signal value with an external system.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
