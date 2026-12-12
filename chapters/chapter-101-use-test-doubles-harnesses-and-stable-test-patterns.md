@@ -128,3 +128,7 @@ it('shows a product name and price', () => {
 ```
 
 Use the project's currency locale and DOM testing library conventions. The helper makes overrides concise, while the assertions reflect what a user can see.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
