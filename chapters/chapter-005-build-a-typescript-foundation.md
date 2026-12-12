@@ -248,3 +248,7 @@ function summarize(books: Book[]): ReadingSummary {
 ```
 
 The input shape, return shape, and transformation are all explicit. A component or service can now call this function and receive editor help for its result.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
