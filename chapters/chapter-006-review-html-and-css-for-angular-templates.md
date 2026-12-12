@@ -177,3 +177,7 @@ Create semantic markup for a form with a book title input, a page count input, a
 ```
 
 The labels name their controls, native constraints reject missing or invalid values, and the button types make each action clear. Angular will later bind this form to application state.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
