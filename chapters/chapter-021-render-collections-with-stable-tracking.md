@@ -184,3 +184,7 @@ export class ReadingItemsComponent {
 ```
 
 The stable `id` key identifies each row, and `filter` returns a new array without the selected item. When the last row is removed, the `@empty` message appears.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
