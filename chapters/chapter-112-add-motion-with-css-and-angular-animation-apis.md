@@ -212,3 +212,7 @@ export class HelpDisclosureComponent {
 ```
 
 When the panel is collapsed, it is removed from the DOM, so its content is not focusable. The button remains available and announces the expanded state. For production, verify focus behavior and reduced-motion behavior in a browser.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
