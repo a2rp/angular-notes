@@ -149,3 +149,7 @@ it('submits a valid display name', async () => {
 ```
 
 Use the test runner's matching mock and assertion APIs. A DOM-testing library can make the test more accessible by locating the field by label.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
