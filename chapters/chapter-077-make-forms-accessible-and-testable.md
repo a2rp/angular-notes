@@ -140,3 +140,7 @@ it('shows an email error after the field is touched', async () => {
 ```
 
 Use the test utilities installed in the project. The component should associate the message with the input using `aria-describedby` while the error is shown.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
