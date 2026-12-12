@@ -137,3 +137,7 @@ describe('route redirects', () => {
 ```
 
 This checks actual route processing rather than merely inspecting the route record.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
