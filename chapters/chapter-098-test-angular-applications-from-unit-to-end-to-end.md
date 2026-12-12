@@ -113,3 +113,7 @@ Create a compact test plan spanning pure logic, Angular integration, and a brows
 6. Run unit tests and build on every CI change; run the browser journey in a controlled CI environment.
 
 This mix gives fast feedback on logic and confidence in the full user workflow without making every test depend on a browser.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
