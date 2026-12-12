@@ -174,3 +174,7 @@ export class ProductNavigationComponent {
 ```
 
 The path is built from segments rather than concatenated into a URL string, and the current route receives an active class.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
