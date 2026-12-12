@@ -164,3 +164,7 @@ export class TaskListComponent {
 ```
 
 The child emits intent; the parent remains the single owner of the task collection.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
