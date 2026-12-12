@@ -133,3 +133,7 @@ echo 'npx ng update @angular/core @angular/cli'
 ```
 
 This script intentionally prints the update command instead of changing dependencies automatically. A maintainer should confirm the target compatibility and commit or checkpoint the baseline before proceeding.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
