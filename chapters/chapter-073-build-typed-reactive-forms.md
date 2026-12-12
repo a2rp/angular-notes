@@ -161,3 +161,7 @@ submit(): void {
 ```
 
 The server must validate all fields again. Never log or store the raw password as ordinary client state.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
