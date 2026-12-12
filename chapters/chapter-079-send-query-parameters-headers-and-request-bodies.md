@@ -142,3 +142,7 @@ load(filters: { category: string; query: string; page: number }): Observable<Pro
 ```
 
 Validate category and page before the call. Query parameters are encoded by the request API and remain visible in URLs and logs, so do not put private values there.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
