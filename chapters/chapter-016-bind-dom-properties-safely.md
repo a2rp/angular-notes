@@ -152,3 +152,7 @@ export class ReadingProgressComponent {
 ```
 
 The progress element receives numeric properties, while the button receives a boolean. In a larger reactive component, `finished` can be a computed signal instead of a getter.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
