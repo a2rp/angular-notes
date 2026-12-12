@@ -164,3 +164,7 @@ export class AppComponent {}
 ```
 
 The root renders its own heading and imports the child component used by its template. A generated project may split these classes into separate files, as shown here.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
