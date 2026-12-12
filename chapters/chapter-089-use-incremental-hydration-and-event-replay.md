@@ -114,3 +114,7 @@ Design a deferred help panel that hydrates when the user interacts with its visi
 ```
 
 Use a real component button whose behavior is supported by the hydration strategy, and test an early keyboard and pointer interaction. Do not defer the primary navigation. Adjust the syntax and configuration for the Angular version in the workspace.
+
+## Further reading
+
+- [Official documentation](https://angular.dev/overview) - consult the primary documentation for this chapter topic and current details.
